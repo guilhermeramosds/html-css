@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            
+        }
+
+        h1 {
+            padding-left: 60px;
+        }
+
+        caption {
+            font-size: 1.5em;
+            font-weight: bold;
+            background-color: rgba(26, 26, 26, 0.955);
+            color: white;
+            padding: 10px;
+        }
+
+        tbody > tr:nth-child(even) { /* 2n */
+            background-color: white;
+        }    
+        
+        tbody > tr:nth-child(odd) { /* 2n-1 */
+            background-color: rgba(158, 158, 158, 0.616);
+        }
+        
+        table {
+            width: 500px;
+            border-collapse: collapse;
+            position: relative;
+        }
+
+        thead > tr > th {
+            position: sticky;
+            top: -1px;
+            background-color: darkslategray;
+        }
+
+        td, th {
+            border: 1px solid black;
+            padding: 7px;
+        }
+
+        .numero {
+            text-align: right;
+        }
+
+        thead, tfoot {
+            background-color: darkslategray;
+            color: white;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Uso de Tabelas Grandes</h1>
+    <!-- 
+       ANATOMIA PARA TABELAS GRANDES
+       TABLE
+            CAPTION
+            THEAD
+               TR, TD, TH
+           TBODY
+               TR, TD, TH
+           TFOOT
+               TR, TD, TH 
+    -->
+
+    <table>
+        <caption>População Brasileira Estimada</caption>
+        <thead>
+            <tr>
+                <th scope="col">Estado</th>
+                <th scope="col" style=" width: 50px;">Populçação Estimada</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>São Paulo</td>
+                <td class="numero">46.179.008</td>
+            </tr>
+            <tr>
+                <td>Minas Gerais</td>
+                <td class="numero">21.460.311</td>
+            </tr>
+            <tr>
+                <td>Rio de Janeiro</td>
+                <td class="numero">17.225.410</td>
+            </tr>
+            <tr>
+                <td>Bahia</td>
+                <td class="numero">14.889.472</td>
+            </tr>
+            <tr>
+                <td>Paraná</td>
+                <td class="numero">11.952.456</td>
+            </tr>
+            <tr>
+                <td>Rio Grande do Sul</td>
+                <td class="numero">11.233.317</td>
+            </tr>
+            <tr>
+                <td>Pernambuco</td>
+                <td class="numero">9.583.176</td>
+            </tr>
+            <tr>
+                <td>Ceará</td>
+                <td class="numero">9.302.211</td>
+            </tr>
+            <tr>
+                <td>Pará</td>
+                <td class="numero">8.756.324</td>
+            </tr>
+            <tr>
+                <td>Santa Catarina</td>
+                <td class="numero">8.312.759</td>
+            </tr>
+            <tr>
+                <td>Goiás</td>
+                <td class="numero">7.495.033</td>
+            </tr>
+            <tr>
+                <td>Maranhão</td>
+                <td class="numero">7.024.557</td>
+            </tr>
+            <tr>
+                <td>Amazonas</td>
+                <td class="numero">4.360.926</td>
+            </tr>
+            <tr>
+                <td>Paraíba</td>
+                <td class="numero">4.182.828</td>
+            </tr>
+            <tr>
+                <td>Espírito Santo</td>
+                <td class="numero">4.150.692</td>
+            </tr>
+            <tr>
+                <td>Mato Grosso</td>
+                <td class="numero">3.950.330</td>
+            </tr>
+            <tr>
+                <td>Rio Grande do Norte</td>
+                <td class="numero">3.463.737</td>
+            </tr>
+            <tr>
+                <td>Piauí</td>
+                <td class="numero">3.392.617</td>
+            </tr>
+            <tr>
+                <td>Alagoas</td>
+                <td class="numero">3.221.128</td>
+            </tr>
+            <tr>
+                <td>Distrito Federal</td>
+                <td class="numero">3.009.996</td>
+            </tr>
+            <tr>
+                <td>Mato Grosso do Sul</td>
+                <td class="numero">2.946.317</td>
+            </tr>
+            <tr>
+                <td>Sergipe</td>
+                <td class="numero">2.307.255</td>
+            </tr>
+            <tr>
+                <td>Rondônia</td>
+                <td class="numero">1.757.338</td>
+            </tr>
+            <tr>
+                <td>Tocantins</td>
+                <td class="numero">1.595.994</td>
+            </tr>
+            <tr>
+                <td>Acre</td>
+                <td class="numero">887.794</td>
+            </tr>
+            <tr>
+                <td>Amapá</td>
+                <td class="numero">809.953</td>
+            </tr>
+            <tr>
+                <td>Roraima</td>
+                <td class="numero">761.012</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th scope="row">População Total</th>
+                <td class="numero"><strong>214.211.951</strong></td>
+            </tr>
+
+        </tfoot>
+    </table>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, fugit dolor! Voluptate ex, doloribus enim pariatur quas atque totam ut, animi soluta consequatur libero repellendus, quo ducimus nesciunt. Accusantium Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat aliquam dolore culpa totam reprehenderit aspernatur laboriosam, sunt, molestias quos sit ullam iste. Tempora, possimus. Quo deserunt exercitationem impedit velit rem! Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam aut vero, accusantium odit minus assumenda quo deleniti eaque placeat eos perferendis est, beatae sit repellat cupiditate facilis! Praesentium, eveniet quas. Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis optio quae numquam rerum vitae consectetur alias quos voluptatem, qui ipsam maxime aperiam officiis eius, sequi doloremque necessitatibus officia nisi odit!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, fugit dolor! Voluptate ex, doloribus enim pariatur quas atque totam ut, animi soluta consequatur libero repellendus, quo ducimus nesciunt. Accusantium Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat aliquam dolore culpa totam reprehenderit aspernatur laboriosam, sunt, molestias quos sit ullam iste. Tempora, possimus. Quo deserunt exercitationem impedit velit rem! Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam aut vero, accusantium odit minus assumenda quo deleniti eaque placeat eos perferendis est, beatae sit repellat cupiditate facilis! Praesentium, eveniet quas. Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis optio quae numquam rerum vitae consectetur alias quos voluptatem, qui ipsam maxime aperiam officiis eius, sequi doloremque necessitatibus officia nisi odit!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, fugit dolor! Voluptate ex, doloribus enim pariatur quas atque totam ut, animi soluta consequatur libero repellendus, quo ducimus nesciunt. Accusantium Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat aliquam dolore culpa totam reprehenderit aspernatur laboriosam, sunt, molestias quos sit ullam iste. Tempora, possimus. Quo deserunt exercitationem impedit velit rem! Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam aut vero, accusantium odit minus assumenda quo deleniti eaque placeat eos perferendis est, beatae sit repellat cupiditate facilis! Praesentium, eveniet quas. Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis optio quae numquam rerum vitae consectetur alias quos voluptatem, qui ipsam maxime aperiam officiis eius, sequi doloremque necessitatibus officia nisi odit!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, fugit dolor! Voluptate ex, doloribus enim pariatur quas atque totam ut, animi soluta consequatur libero repellendus, quo ducimus nesciunt. Accusantium Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat aliquam dolore culpa totam reprehenderit aspernatur laboriosam, sunt, molestias quos sit ullam iste. Tempora, possimus. Quo deserunt exercitationem impedit velit rem! Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam aut vero, accusantium odit minus assumenda quo deleniti eaque placeat eos perferendis est, beatae sit repellat cupiditate facilis! Praesentium, eveniet quas. Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis optio quae numquam rerum vitae consectetur alias quos voluptatem, qui ipsam maxime aperiam officiis eius, sequi doloremque necessitatibus officia nisi odit!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, fugit dolor! Voluptate ex, doloribus enim pariatur quas atque totam ut, animi soluta consequatur libero repellendus, quo ducimus nesciunt. Accusantium Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat aliquam dolore culpa totam reprehenderit aspernatur laboriosam, sunt, molestias quos sit ullam iste. Tempora, possimus. Quo deserunt exercitationem impedit velit rem! Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam aut vero, accusantium odit minus assumenda quo deleniti eaque placeat eos perferendis est, beatae sit repellat cupiditate facilis! Praesentium, eveniet quas. Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis optio quae numquam rerum vitae consectetur alias quos voluptatem, qui ipsam maxime aperiam officiis eius, sequi doloremque necessitatibus officia nisi odit!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, fugit dolor! Voluptate ex, doloribus enim pariatur quas atque totam ut, animi soluta consequatur libero repellendus, quo ducimus nesciunt. Accusantium Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat aliquam dolore culpa totam reprehenderit aspernatur laboriosam, sunt, molestias quos sit ullam iste. Tempora, possimus. Quo deserunt exercitationem impedit velit rem! Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam aut vero, accusantium odit minus assumenda quo deleniti eaque placeat eos perferendis est, beatae sit repellat cupiditate facilis! Praesentium, eveniet quas. Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis optio quae numquam rerum vitae consectetur alias quos voluptatem, qui ipsam maxime aperiam officiis eius, sequi doloremque necessitatibus officia nisi odit!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, fugit dolor! Voluptate ex, doloribus enim pariatur quas atque totam ut, animi soluta consequatur libero repellendus, quo ducimus nesciunt. Accusantium Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat aliquam dolore culpa totam reprehenderit aspernatur laboriosam, sunt, molestias quos sit ullam iste. Tempora, possimus. Quo deserunt exercitationem impedit velit rem! Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam aut vero, accusantium odit minus assumenda quo deleniti eaque placeat eos perferendis est, beatae sit repellat cupiditate facilis! Praesentium, eveniet quas. Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis optio quae numquam rerum vitae consectetur alias quos voluptatem, qui ipsam maxime aperiam officiis eius, sequi doloremque necessitatibus officia nisi odit!</p>
+
+    
+</body>
+</html>
